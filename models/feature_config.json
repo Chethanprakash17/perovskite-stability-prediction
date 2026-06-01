@@ -1,0 +1,26 @@
+{
+    "selected_features": [
+        "Formation_Energy",
+        "Band_Gap",
+        "Density",
+        "Tolerance_Factor",
+        "Octahedral_Factor",
+        "Electronegativity_Diff",
+        "Atomic_Radius_Ratio",
+        "Lattice_Parameter_a",
+        "Cell_Volume",
+        "A_site_Cs",
+        "A_site_Li",
+        "A_site_Na",
+        "B_site_Bi",
+        "B_site_Ge",
+        "B_site_Sb",
+        "B_site_Sn",
+        "X_site_Br",
+        "X_site_Cl",
+        "X_site_I",
+        "Space_Group_167.0",
+        "Space_Group_186.0",
+        "Space_Group_221.0"
+    ]
+}
